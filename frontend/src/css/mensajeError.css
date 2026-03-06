@@ -1,0 +1,13 @@
+.mensaje-error {
+    background-color: rgba(255, 0, 0, 0.342);
+    color: #fff;
+    font-size: 14px;
+    border: 1px solid rgba(255, 0, 0, 0.5);
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 10px 0;
+}
+
+.mensaje-error p {
+    margin: 0;
+}

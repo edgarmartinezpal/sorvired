@@ -1,0 +1,448 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   SORVIRED — Variables de tema y estilos base
+   ============================================ */
+
+:root {
+  /* Modo claro */
+  --color-fondo: #F1F5F9;
+  --color-fondo-secundario: #E2E8F0;
+  --color-superficie: #FFFFFF;
+  --color-superficie-hover: #F8FAFC;
+  --color-borde: #CBD5E1;
+  --color-texto: #0F172A;
+  --color-texto-secundario: #475569;
+  --color-navbar: #1E293B;
+  --color-sidebar: #F8FAFC;
+  --color-sidebar-hover: #E2E8F0;
+}
+
+.dark {
+  /* Modo oscuro */
+  --color-fondo: #0F0F1A;
+  --color-fondo-secundario: #1A1A2E;
+  --color-superficie: #1E293B;
+  --color-superficie-hover: #2D3548;
+  --color-borde: #3D4559;
+  --color-texto: #F8FAFC;
+  --color-texto-secundario: #94A3B8;
+  --color-navbar: #1A1A2E;
+  --color-sidebar: #16213E;
+  --color-sidebar-hover: #1E293B;
+}
+
+/* Base Brand Colors */
+:root {
+  --color-brand: #1A56DB;
+  --color-brand-hover: #1347B8;
+  --color-exito: #059669;
+  --color-exito-hover: #047857;
+  --color-peligro: #DC2626;
+  --color-peligro-hover: #B91C1C;
+  --color-advertencia: #D97706;
+  --color-advertencia-hover: #B45309;
+}
+
+/* Daltonismo: Protanopia (Rojo-Ciego) */
+[data-daltonismo="protanopia"] {
+  --color-brand: #0072B2;
+  --color-brand-hover: #005A8D;
+  --color-exito: #F0E442;
+  --color-exito-hover: #D8CD3B;
+  --color-peligro: #D55E00;
+  --color-peligro-hover: #B85100;
+  --color-advertencia: #E69F00;
+  --color-advertencia-hover: #CC8B00;
+
+  /* Drastic UI Transformation: Protanopia */
+  --color-fondo: #E1E8F0;
+  --color-fondo-secundario: #CFD9E6;
+  --color-superficie: #F8FAFC;
+  --color-superficie-hover: #EBEFF5;
+  --color-borde: #A0B0C5;
+  --color-navbar: #004D7A;
+  /* Deep Blue Navbar */
+  --color-sidebar: #D1DDEB;
+  --color-sidebar-hover: #C1CFDF;
+  --color-texto: #002B45;
+  --color-texto-secundario: #405D75;
+}
+
+[data-daltonismo="protanopia"].dark,
+.dark [data-daltonismo="protanopia"] {
+  --color-fondo: #001A2C;
+  --color-fondo-secundario: #00253D;
+  --color-superficie: #002D4A;
+  --color-superficie-hover: #003A5E;
+  --color-borde: #004A75;
+  --color-navbar: #000F1A;
+  --color-sidebar: #001A2C;
+  --color-sidebar-hover: #00253D;
+  --color-texto: #E1F5FE;
+  --color-texto-secundario: #81D4FA;
+}
+
+/* Daltonismo: Deuteranopia (Verde-Ciego) */
+[data-daltonismo="deuteranopia"] {
+  --color-brand: #0052CC;
+  --color-brand-hover: #003D99;
+  --color-exito: #EDD900;
+  --color-exito-hover: #C9B800;
+  --color-peligro: #6B4E00;
+  --color-peligro-hover: #523B00;
+  --color-advertencia: #56B4E9;
+  --color-advertencia-hover: #3D9FD5;
+
+  /* Drastic UI Transformation: Deuteranopia */
+  --color-fondo: #F0EDE1;
+  --color-fondo-secundario: #E6E1CF;
+  --color-superficie: #FAF9F5;
+  --color-superficie-hover: #F2EFE6;
+  --color-borde: #C5BBA0;
+  --color-navbar: #4D3D00;
+  /* Deep Earthy Navbar */
+  --color-sidebar: #EBDDC1;
+  --color-sidebar-hover: #DFCEB1;
+  --color-texto: #2B2100;
+  --color-texto-secundario: #5D5240;
+}
+
+[data-daltonismo="deuteranopia"].dark,
+.dark [data-daltonismo="deuteranopia"] {
+  --color-fondo: #1A1400;
+  --color-fondo-secundario: #251D00;
+  --color-superficie: #2D2400;
+  --color-superficie-hover: #3A2E00;
+  --color-borde: #4A3B00;
+  --color-navbar: #0F0A00;
+  --color-sidebar: #1A1400;
+  --color-sidebar-hover: #251D00;
+  --color-texto: #FFFDE7;
+  --color-texto-secundario: #FFF59D;
+}
+
+/* Daltonismo: Tritanopia (Azul-Ciego) */
+[data-daltonismo="tritanopia"] {
+  --color-brand: #009E73;
+  --color-brand-hover: #00805D;
+  --color-exito: #0072B2;
+  --color-exito-hover: #005A8D;
+  --color-peligro: #D55E00;
+  --color-peligro-hover: #B85100;
+  --color-advertencia: #F0E442;
+  --color-advertencia-hover: #D8CD3B;
+
+  /* Drastic UI Transformation: Tritanopia */
+  --color-fondo: #F0F5F2;
+  --color-fondo-secundario: #E1EBE6;
+  --color-superficie: #F8FBF9;
+  --color-superficie-hover: #EBF2EE;
+  --color-borde: #A0C5B0;
+  --color-navbar: #004D38;
+  /* Deep Teal Navbar */
+  --color-sidebar: #D1EBDD;
+  --color-sidebar-hover: #C1DFC1;
+  --color-texto: #002B1D;
+  --color-texto-secundario: #405D52;
+}
+
+[data-daltonismo="tritanopia"].dark,
+.dark [data-daltonismo="tritanopia"] {
+  --color-fondo: #001A12;
+  --color-fondo-secundario: #00251A;
+  --color-superficie: #002D20;
+  --color-superficie-hover: #003A29;
+  --color-borde: #004A35;
+  --color-navbar: #000F0A;
+  --color-sidebar: #001A12;
+  --color-sidebar-hover: #00251A;
+  --color-texto: #E0F2F1;
+  --color-texto-secundario: #80CBC4;
+}
+
+/* ============================================
+   Estilos base
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* ============================================
+   Accesibilidad: Focus visible
+   ============================================ */
+
+*:focus-visible {
+  outline: 4px solid #4A7AFF;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Eliminar outline por defecto del mouse */
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ============================================
+   Scrollbar personalizada
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-fondo-secundario);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-borde);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ============================================
+   Utilidades de accesibilidad
+   ============================================ */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ============================================
+   Botones accesibles (mínimo 48x48px)
+   ============================================ */
+
+.btn-accesible {
+  min-width: 56px;
+  min-height: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  font-family: inherit;
+  padding: 14px 28px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  gap: 10px;
+  letter-spacing: 0.01em;
+}
+
+.btn-accesible:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.btn-accesible:active {
+  transform: translateY(0);
+}
+
+.btn-primario {
+  background-color: var(--color-brand);
+  color: #fff;
+}
+
+.btn-primario:hover {
+  background-color: var(--color-brand-hover);
+}
+
+.btn-exito {
+  background-color: var(--color-exito);
+  color: #fff;
+}
+
+.btn-exito:hover {
+  background-color: var(--color-exito-hover);
+}
+
+.btn-peligro {
+  background-color: var(--color-peligro);
+  color: #fff;
+}
+
+.btn-peligro:hover {
+  background-color: var(--color-peligro-hover);
+}
+
+.btn-neutro {
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  border: 1px solid var(--color-borde);
+}
+
+.btn-neutro:hover {
+  background-color: var(--color-superficie-hover);
+}
+
+.btn-advertencia {
+  background-color: var(--color-advertencia);
+  color: #fff;
+}
+
+.btn-advertencia:hover {
+  background-color: var(--color-advertencia-hover);
+}
+
+/* Botón Me gusta — rojo vibrante */
+.btn-me-gusta {
+  background-color: #E11D48;
+  color: #fff;
+}
+
+.btn-me-gusta:hover {
+  background-color: #BE123C;
+}
+
+/* Botón Comentar — añil */
+.btn-comentar {
+  background-color: #4F46E5;
+  color: #fff;
+}
+
+.btn-comentar:hover {
+  background-color: #4338CA;
+}
+
+/* Botón Compartir — violeta */
+.btn-compartir {
+  background-color: #7C3AED;
+  color: #fff;
+}
+
+.btn-compartir:hover {
+  background-color: #6D28D9;
+}
+
+/* Botón Guardar — teal */
+.btn-guardar {
+  background-color: #0D9488;
+  color: #fff;
+}
+
+.btn-guardar:hover {
+  background-color: #0F766E;
+}
+
+/* Botón Enviar/Publicar — verde esmeralda */
+.btn-publicar {
+  background-color: var(--color-exito);
+  color: #fff;
+}
+
+.btn-publicar:hover {
+  background-color: var(--color-exito-hover);
+}
+
+/* Botón Cancelar/Cerrar — gris azulado */
+.btn-cancelar {
+  background-color: #475569;
+  color: #fff;
+}
+
+.btn-cancelar:hover {
+  background-color: #334155;
+}
+
+/* ============================================
+   Input accesible reutilizable
+   ============================================ */
+
+.input-accesible {
+  width: 100%;
+  min-height: 56px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 2px solid var(--color-borde);
+  background-color: var(--color-fondo-secundario);
+  color: var(--color-texto);
+  font-size: 1.05rem;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-accesible:focus {
+  border-color: #1A56DB;
+  box-shadow: 0 0 0 4px rgba(26, 86, 219, 0.2);
+}
+
+.input-accesible::placeholder {
+  color: var(--color-texto-secundario);
+  font-size: 0.975rem;
+}
+
+/* Variante para inputs con icono a la izquierda */
+.input-accesible--con-icono {
+  padding-left: 48px;
+}
+
+/* ============================================
+   Tarjeta/Superficie base
+   ============================================ */
+
+.card {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ============================================
+   Transiciones suaves de tema
+   ============================================ */
+
+nav,
+aside,
+footer,
+main,
+.card,
+button,
+a,
+input,
+textarea {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ============================================
+   Textarea — estilos base globales
+   ============================================ */
+textarea {
+  font-family: inherit;
+  min-height: 100px;
+  resize: none !important;
+}

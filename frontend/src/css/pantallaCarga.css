@@ -1,0 +1,11 @@
+.pantalla-carga {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3a3a3a;
+    z-index: 100000;
+    overflow: hidden;
+    
+}

@@ -1,0 +1,9 @@
+node_modules/
+backend/node_modules
+frontend/node_modules
+frontend/dist
+frontend/.next
+.env
+backend/.env
+.cache
+backend/.cache

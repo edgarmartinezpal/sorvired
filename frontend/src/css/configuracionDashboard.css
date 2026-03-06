@@ -1,0 +1,22 @@
+h3 {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    outline: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #000;
+    background-color: #272727;
+    color: #fff;
+    font-size: 14px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contenido-dashboard div > div {
+    margin-bottom: 25px;
+}

@@ -1,0 +1,15 @@
+.input {
+    width: 100%;
+    outline: none;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;      /* 2.5 * 4px = 10px */
+    padding-bottom: 10px;
+    border-radius: 0.25rem; /* Valor por defecto de rounded */
+    border: 1px solid black;
+    background-color: #272727;
+    color: white;
+    font-size: 0.875rem;    /* text-sm equivale a 14px */
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}

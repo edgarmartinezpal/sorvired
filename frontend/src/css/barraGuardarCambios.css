@@ -1,0 +1,67 @@
+.barra-guardar-cambios {
+    display: flex;
+    background-color: #000;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    padding: 5px 20px;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 20px;
+    width: 700px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+    box-sizing: border-box;
+    margin-bottom: 0!important;
+}
+
+.barra-guardar-cambios .barra-guardar-cambios-btns {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 0!important;
+}
+
+.barra-guardar-cambios .barra-guardar-cambios-btns button:nth-child(1) {
+    background-color: transparent;
+    color: #8ca0fa;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.barra-guardar-cambios .barra-guardar-cambios-btns button:nth-child(1):hover {
+    color: #6b7fda;
+    text-decoration: underline;
+}
+
+.barra-guardar-cambios .barra-guardar-cambios-btns button:nth-child(2) {
+    background-color: #00863a;
+    color: #fff;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.barra-guardar-cambios .barra-guardar-cambios-btns button:nth-child(2):hover {
+    background-color: #00662b;
+}
+
+.barra-guardar-cambios-mostrar {
+    bottom: 20px;
+    transition: .5s ease;
+}
+
+.barra-guardar-cambios-ocultar {
+    transition: .5s ease;
+    bottom: -100px;
+}
